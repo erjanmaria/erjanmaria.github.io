@@ -236,13 +236,15 @@
 		<script src="https://unpkg.com/masonry-layout@4/dist/masonry.pkgd.min.js"></script>
 		
 	<script>
-	  const grid = document.querySelector('.grid');
+	window.addEventListener("load", () => {
+	const grid = document.querySelector('.grid');
 	  new Masonry(grid, {
 		itemSelector: '.grid-item',
 		columnWidth: '.grid-item',
 		percentPosition: true,
 		gutter: 20
 	  });
+	});
 	</script>
 	
 	<script>
